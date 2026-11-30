@@ -1,4 +1,4 @@
-# Hi there, I'm Hashua Warr 👋
+# Hi, I'm Hashua Warr 👋
 
 <h3 align="center">An engineering graduate passionate about cloud infrastructure and building reliable, scalable systems!</h3>
 
