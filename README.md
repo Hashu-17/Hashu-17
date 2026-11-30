@@ -18,8 +18,8 @@
 Previously,
 
 - 🎓 B.Tech Electrical Engineering @ **NIT Meghalaya**
-- ☁️ DevOps Intern @ **National Informatics Centre (NIC)**
-- 🔧 DevOps Intern @ **NIELIT Shillong**
+- ☁️ Intern @ **National Informatics Centre (NIC)**
+- 🔧 Intern @ **NIELIT Shillong**
 - 🖥️ Intern @ **NECTAR Shillong**
 
 I enjoy building reliable infrastructure, automating deployments, and developing scalable cloud-native systems.
