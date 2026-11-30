@@ -1,8 +1,6 @@
 # Hi there, I'm Hashua Warr 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=DevOps+Engineer;Cloud+Infrastructure+%26+Automation;CI%2FCD+%7C+Docker+%7C+Kubernetes;Infrastructure+as+Code+%7C+Terraform;Monitoring+%7C+Observability;Always+Learning.+Always+Building." />
-</p>
+<h3 align="center">Passionate about cloud infrastructure, CI/CD automation, and building reliable, scalable systems!</h3>
 
 <p align="center">
   <a href="https://github.com/Hashu-17">
@@ -17,13 +15,11 @@
 
 ## About Me
 
-I'm **Hashua Warr**, an Electrical Engineering graduate from **National Institute of Technology Meghalaya**, passionate about cloud infrastructure, DevOps engineering and automation.
-
 Previously,
 
 - 🎓 B.Tech Electrical Engineering @ **NIT Meghalaya**
-- ☁️ Intern @ **National Informatics Centre (NIC)**
-- 🔧 Intern @ **NIELIT Shillong**
+- ☁️ DevOps Intern @ **National Informatics Centre (NIC)**
+- 🔧 DevOps Intern @ **NIELIT Shillong**
 - 🖥️ Intern @ **NECTAR Shillong**
 
 I enjoy building reliable infrastructure, automating deployments, and developing scalable cloud-native systems.
@@ -38,14 +34,17 @@ I enjoy building reliable infrastructure, automating deployments, and developing
 
 ---
 
-## GitHub Analytics
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hashu-17&show_icons=true&theme=tokyonight&hide_border=true"/>
-
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Hashu-17&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashu-17&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashu-17&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hashu-17&theme=tokyonight" alt="GitHub Profile Summary"/>
 </p>
