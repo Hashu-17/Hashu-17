@@ -1,6 +1,6 @@
 # Hi there, I'm Hashua Warr 👋
 
-<h3 align="center">Passionate about cloud infrastructure, CI/CD automation, and building reliable, scalable systems!</h3>
+<h3 align="center">Passionate about cloud infrastructure and building reliable, scalable systems!</h3>
 
 <p align="center">
   <a href="https://github.com/Hashu-17">
